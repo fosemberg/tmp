@@ -131,8 +131,11 @@ table { width: 100%; font-size: 28px; color: #EAF2FF; margin: 44px 0 0; }
 html { background: #05080F }
 .pg { max-width: 1920px; margin: 0 auto; padding: 20px 24px 72px }
 .pg-title { font: 600 20px/1.3 Inter, Arial, sans-serif; color: #EAF2FF; margin: 0 0 4px }
-.pg-sub { font: 15px/1.5 Inter, Arial, sans-serif; color: #9FB2CC; margin: 0 0 16px }
+.pg-sub { font: 15px/1.5 Inter, Arial, sans-serif; color: #9FB2CC; margin: 0 0 16px; max-width: 980px }
+.pg-sub b { color: #EAF2FF }
 .pg-stage { width: calc(1920px * var(--s)); height: calc(1080px * var(--s)); overflow: hidden; border-radius: 8px; box-shadow: 0 2px 24px #000a }
+.pg-stage + .pg-box { margin-top: 20px }
+.pg-next { margin-top: 56px }
 .frame { width: 1920px; height: 1080px; transform: scale(var(--s)); transform-origin: 0 0 }
 .pg-box { max-width: 980px; margin: 20px 0 0; padding: 16px 20px; border: 1px solid #1E2A44; border-radius: 8px; background: #0C1322; font: 16px/1.55 Inter, Arial, sans-serif; color: #C9D6EA }
 .pg-box p { margin: 0 0 10px }
@@ -141,7 +144,7 @@ html { background: #05080F }
 .pg-box a { color: #3DE0FF; text-underline-offset: 2px }
 .pg-box code { font: 14px/1.4 'JetBrains Mono', ui-monospace, monospace; background: #16213A; padding: 1px 5px; border-radius: 4px }
 .pg-k { font: 600 13px/1.4 'JetBrains Mono', ui-monospace, monospace !important; letter-spacing: .08em; text-transform: uppercase; color: #6F84A3 !important }
-@media print { .pg-box, .pg-title, .pg-sub { display: none } .pg { padding: 0 } }
+@media print { .pg-box, .pg-title, .pg-sub { display: none } .pg { padding: 0 } .pg-next { margin-top: 0 } }
 </style>
 </head>
 <body>
@@ -173,8 +176,7 @@ html { background: #05080F }
 </div></div>
 <div class="pg-box">
 <p class="pg-k">To add it to the deck</p>
-<p>Download <a href="86e5dffb.html" download><b>86e5dffb.html</b></a>, the slide as the deck takes it: one <code>&lt;section&gt;</code> with the deck’s own classes, its logo and the speaker notes. In the chat where the deck is edited, attach the file and ask Claude to replace slide <code>86e5dffb</code> with it. Nothing else in the deck changes.</p>
-<p>As a picture: <a href="slide.png">slide.png</a>. What is behind it: <a href="../orbit-competitors/">Orbit competitors, the interim report</a>.</p>
+<p>Download <a href="86e5dffb.html" download><b>86e5dffb.html</b></a>, the slide as the deck takes it: one <code>&lt;section&gt;</code> with the deck’s own classes, its logo and the speaker notes. In the chat where the deck is edited, attach the file and ask Claude to replace slide <code>86e5dffb</code> with it. Nothing else in the deck changes. As a picture: <a href="slide.png">slide.png</a>.</p>
 </div>
 <div class="pg-box">
 <p class="pg-k">Speaker notes</p>
@@ -182,6 +184,9 @@ html { background: #05080F }
 <p>If asked about UiPath: for automations on UiPath it is nearly the full cycle; Orbit gives ordinary code and skills outside a vendor’s platform and cuts the cost of AI runs.</p>
 <p>If asked about Linear: our Build stage takes its work from Linear, and Linear now sells its own cloud agent and workbench, so Build is where we differ least. Linear does not find what to build from observed work, has no reuse decision, does not move AI steps into code, and does not run on-prem.</p>
 <p>If asked about Anthropic: our supplier and our nearest neighbour for Sidekick and Optimize; cloud only, with no finding of what to build and no count of savings.</p>
+</div>
+<div class="pg-box">
+<p>More detail for questions: <a href="../orbit-benchmarking-qa/">two backup slides</a>. What is behind them: <a href="../orbit-competitors/">Orbit competitors, the interim report</a>.</p>
 </div>
 </div>
 <script>
